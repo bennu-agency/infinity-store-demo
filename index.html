@@ -179,6 +179,12 @@ textarea{min-height:74px;resize:vertical}
 .cust input{margin-top:8px}
 .cf{display:grid;gap:6px;margin-top:8px}
 .cf input{font-size:.78rem;padding:8px 10px;border-radius:9px;margin:0}
+.qstrip{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 12px;box-shadow:0 6px 18px rgba(22,18,16,.06)}
+.qstrip .lbl{font-size:.72rem;font-weight:800;color:var(--gold-2);display:block}
+.qstrip .qi{display:flex;gap:8px;align-items:center;margin-top:8px}
+.qstrip .qi img{width:52px;height:52px;border-radius:12px;object-fit:cover;border:1px solid var(--line);cursor:pointer;flex:0 0 auto}
+.qstrip .qi button{margin-inline-start:auto;font-size:.72rem;font-weight:800;background:var(--ink);color:#fff;border-radius:999px;padding:9px 12px;white-space:nowrap}
+@media(max-width:699px){.hero .shot img{height:230px}}
 </style>
 </head>
 <body>
@@ -209,6 +215,16 @@ textarea{min-height:74px;resize:vertical}
     <span class="badge">🚚 شحن لكل المحافظات</span>
     <span class="badge">⚡ نفس اليوم للمناطق القريبة</span>
     <span class="badge">🎁 تغليف بعناية</span>
+   </div>
+   <div class="qstrip">
+    <span class="lbl">جديد · كتب كتاب وإنجرافنج بالاسم — 14 تصميم</span>
+    <div class="qi">
+     <img src="k04.webp" alt="مرآة كتب كتاب بحدود لؤلؤ" onclick="openProd('kb2')">
+     <img src="k01.webp" alt="طبلية أكريليك سماوي" onclick="openProd('kb1')">
+     <img src="k07.webp" alt="مرآة موجة بالكريستال" onclick="openProd('kb5')">
+     <img src="k15.webp" alt="سيت كتب كتاب كامل" onclick="openProd('kb13')">
+     <button onclick="setCat('katb')">شوف الكل ←</button>
+    </div>
    </div>
    <div class="cta">
     <a class="btn btn-dark" href="#shop" onclick="setCat('katb');return false">💍 كتب كتاب بالاسم</a>
